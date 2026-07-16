@@ -37,12 +37,12 @@ featured: false
 #   icon_pack: fab
 #   icon: twitter
 
-url_pdf:
+url_pdf: "manyek2025.pdf"
 url_code:
 url_dataset:
 url_poster:
 url_project:
-url_slides: "manyek_ea_2025.pdf"
+url_slides:
 url_source:
 url_video:
 

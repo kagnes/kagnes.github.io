@@ -1,7 +1,7 @@
 ---
 # Documentation: https://wowchemy.com/docs/managing-content/
 
-title: "*Beszélhetnékem van* – a hirtelen késztetést kifejező -⁠hatnék/hetnék konstrukció [*Beszélhetnékem van* "I have an urge to talk" – the impulsative -hatnék/hetnék construction]"
+title: "*Beszélhetnékem van* – a hirtelen késztetést kifejező -⁠hatnék/hetnék konstrukció [Beszélhetnékem van "I have an urge to talk" – the impulsative -hatnék/hetnék construction]"
 authors:
    - Kalivoda, Ágnes – Ackerman, Farrell – Malouf, Robert
 date: 2025-01-01T21:00:43+02:00
@@ -37,12 +37,12 @@ featured: false
 #   icon_pack: fab
 #   icon: twitter
 
-url_pdf:
+url_pdf: "manyek2025.pdf"
 url_code:
 url_dataset:
 url_poster:
 url_project:
-url_slides: "manyek_ea_2025.pdf"
+url_slides:
 url_source:
 url_video:
 
